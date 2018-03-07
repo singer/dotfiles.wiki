@@ -1,1 +1,0 @@
-GIT_SSH_COMMAND='ssh -i /home/singer/.ssh/phantom_id_rsa' git clone https://phauci2018@github.com/PhantomAuto/vdock.git
