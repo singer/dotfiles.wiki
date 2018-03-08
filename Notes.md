@@ -1,3 +1,8 @@
+## networking restart ubuntu 16.04 ip address is kept
+Please be aware that at least on Ubuntu Server 16.04, you need to use the ip command to flush the interface address before restarting networking, otherwise changes in the interfaces file will not take effect:  
+`sudo ip addr flush interface-name`
+https://askubuntu.com/questions/333063/restart-network-interface-after-editing-etc-network-interfaces/333100
+
 ## TCPDUMP AS DAEMON
 http://www.alexlinux.com/run-tcpdump-in-daemon-mode/
 
