@@ -34,3 +34,5 @@ xrandr --output DP-1-1 --auto --left-of LVDS1
 
 ### XDMCP
 https://wiki.archlinux.org/index.php/XDMCP
+https://unix.stackexchange.com/questions/205008/configure-xdm-to-accept-remote-logins
+http://en.tldp.org/HOWTO/XDMCP-HOWTO/procedure.html
