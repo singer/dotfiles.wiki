@@ -1,3 +1,6 @@
+### Run bash inside built image
+`docker run -it phau/img-vtrunkd-base:test /bin/bash -c '/bin/bash -l`
+
 ### Build image with specific tag
 `docker build . -t vtrunkd-base`
 
