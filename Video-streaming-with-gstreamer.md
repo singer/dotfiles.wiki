@@ -27,3 +27,5 @@ http://gstreamer-devel.966125.n4.nabble.com/linux-vaapi-Could-not-initialize-sup
 https://wiki.archlinux.org/index.php/Hardware_video_acceleration
 https://forum.voidlinux.eu/t/nvidia-gpu-hardware-video-acceleration-preferrably-with-nouveau-driver/931/6
 
+Solution
+apt remove gstreamer1.0-vaapi
