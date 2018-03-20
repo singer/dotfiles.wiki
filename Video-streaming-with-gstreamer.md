@@ -17,5 +17,13 @@ https://gstreamer.freedesktop.org/documentation
 https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions
 http://www.einarsundgren.se/gstreamer-basic-real-time-streaming-tutorial/
 https://stackoverflow.com/questions/29794053/streaming-mp4-video-file-on-gstreamer
-https://github.com/aospan/docker-gstreamer-vaapi/blob/master/Makefile
+https://github.com/aospan/docker-gstreamer-vaapi/blob/master/Makefile  
+https://stackoverflow.com/questions/42498991/how-to-use-gst-launch-to-streaming-mp4-audio-and-video-via-rtp-and-play-it  
+https://stackoverflow.com/questions/13500893/decode-a-mp4-video-with-gstreamer
+https://stackoverflow.com/questions/44774466/gstreamer-pipeline-to-playback-mp4-file-on-windows
+
+##### Nvidia issues
+http://gstreamer-devel.966125.n4.nabble.com/linux-vaapi-Could-not-initialize-supporting-library-td4676747.html
+https://wiki.archlinux.org/index.php/Hardware_video_acceleration
+https://forum.voidlinux.eu/t/nvidia-gpu-hardware-video-acceleration-preferrably-with-nouveau-driver/931/6
 
