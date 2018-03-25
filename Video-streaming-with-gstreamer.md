@@ -6,6 +6,10 @@
 ### Stream from source
 ```gst-launch-1.0 videotestsrc ! queue ! x264enc ! h264parse ! mpegtsmux ! rtpmp2tpay ! udpsink host=192.168.11.112 port=5000```
 
+### Play mp4
+```gst-launch-1.0 -v filesrc location = /home/singer/Videos/TearsOfSteel.mp4 ! decodebin ! videoconvert ! ximagesink```
+
+
 
 ### OSS / Public videos for testing
 https://gist.github.com/jsturgis/3b19447b304616f18657
