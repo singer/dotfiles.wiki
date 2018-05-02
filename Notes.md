@@ -94,7 +94,9 @@ https://www.hiroom2.com/2017/08/04/ubuntu-1604-sshfs-en/
 S_COMM_IP=148.251.238.22 CARPC_INTERFACE=enp2s0 docker-compose -f c-comm-prod.yml up
 
 ### MASQUERADE
-
+Where wlp3s0 - interface with internet
+```
 iptables -t nat -A POSTROUTING -o wlp3s0 -j MASQUERADE
 iptables -A FORWARD -i wlp3s0 -o enp0s25 -m state --state RELATED,ESTABLISHED -j ACCEPT
 iptables -A FORWARD -i enp0s25 -o wlp3s0 -j ACCEPT
+```
