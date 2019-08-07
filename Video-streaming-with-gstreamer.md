@@ -34,7 +34,11 @@ https://forum.voidlinux.eu/t/nvidia-gpu-hardware-video-acceleration-preferrably-
 Solution
 apt remove gstreamer1.0-vaapi
 
+
+
 #### Stream and receive rtp stream with docker
+
+```
 # [decodebin]    - auto-magically constructs a decoding pipeline using available 
 #                  decoders and demuxers via auto-plugging.
 # [x264enc]      - element encodes raw video into H264 compressed data, also 
@@ -84,5 +88,5 @@ networks:
     ipam:
       config:
       - subnet: 192.168.21.0/24
-
+```
 
